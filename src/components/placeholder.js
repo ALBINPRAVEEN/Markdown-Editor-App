@@ -2,7 +2,7 @@
 
 const placeholder = `# Hello 👋
 
-Markdown editor designed by [ALBINPRAVEEN](https://albinpraveen.ml)
+Markdown editor designed by [ALBINPRAVEEN](https://albinpraveen.com)
 
 ## 🤷‍♂️ What can you write here
 
